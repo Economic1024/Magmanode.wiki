@@ -5,7 +5,14 @@ answer some of your questions!
 
 ***
 
-[Discord](https://discord.gg/uddhVgnWDT)
+> [!IMPORTANT]
+> We are not affiliated with Magma node At all
+> we are just making this to help people at discord that are asking already answered questions!
+
+> [!TIP]
+> If your Questions was not answered then You can Join the [The Official Magma node Discord](https://discord.gg/uddhVgnWDT) for support!
+
+
 
 
 > other stuff will be here later on
